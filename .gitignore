@@ -1,0 +1,8 @@
+# Track only Assets folder in this repo
+/*
+!/Assets/
+!.gitignore
+
+# Optional ignores inside Assets
+/Assets/Library/
+/Assets/Temp/
